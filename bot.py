@@ -7,7 +7,7 @@ import time
 # CONFIG
 # =========================
 
-TOKEN = "8287132634:AAFD6qOIjGyuZNCqssUSSuBhDR5QESu-4W8"
+TOKEN = "8889097082:AAFRKhlonEdntKOoqii8lOTtn2Tge2zrtIw"
 ADMIN_ID = 7178202912
 
 URL = f"https://api.telegram.org/bot{TOKEN}"
